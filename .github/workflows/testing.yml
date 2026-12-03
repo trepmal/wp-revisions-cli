@@ -13,8 +13,7 @@ on:
 
 jobs:
   test:
-    uses: trepmal/.github-test/.github/workflows/reusable-testing.yml@add/coverage-input
+    uses: trepmal/.github-test/.github/workflows/reusable-testing.yml@main
     with:
-      minimum-php: '7.1'
+      minimum-php: '7.4'
       minimum-wp: '6.1'
-      with-coverage: false
